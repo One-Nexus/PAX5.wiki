@@ -19,6 +19,7 @@
 * Styled with Polymorph (all-in-one module with JSS styles)
 * Fully responsive
 * Fully customizable
+* Built using [Synergy](#TODO)
 
 > [Learn how to integrate with React](#TODO)
 
@@ -67,6 +68,12 @@ export default App;
             <td><code>String</code></td>
             <td><code>PAX5</code></td>
             <td>The namespace to use for the rendered DOM element</td>
+        </tr>
+        <tr>
+            <td><code>no-gutter</code></td>
+            <td><code>Boolean</code></td>
+            <td><code>false</code></td>
+            <td>Enable to render columns with no separating gutter/margin</td>
         </tr>
         <tr>
             <td><code><a href="#configuration">[config]</a></code></td>
@@ -118,6 +125,12 @@ export default App;
             <td><code>Number</code></td>
             <td><code>undefined</code></td>
             <td>Pull column by X amount of column spans</td>
+        </tr>
+        <tr>
+            <td><code><a href="#breakpoint-x">[breakpoint-[x]]</a></code></td>
+            <td><code>Array</code></td>
+            <td><code>undefined</code></td>
+            <td>Width to use at specified breakpoint</td>
         </tr>
         <tr>
             <td><code><a href="#configuration">[config]</a></code></td>
@@ -204,6 +217,19 @@ export default App;
     <PAX5.column width={2}>Column 1</PAX5.column>
     <PAX5.column width={4}>Column 2</PAX5.column>
     <PAX5.column width={3} pull={3}>Column 3</PAX5.column>
+</PAX5.row>
+```
+
+#### `breakpoint-[x]`
+
+> Render columns at different widths depending on the window width
+
+```jsx
+<PAX5.row>
+    <PAX5.column breakpoint-1={[1,2]} breakpoint-2={[1,3]} breakpoint-3={[1,4]}>Column 1</PAX5.column>
+    <PAX5.column breakpoint-1={[1,2]} breakpoint-2={[1,3]} breakpoint-3={[1,4]}>Column 1</PAX5.column>
+    <PAX5.column breakpoint-1={[1,2]} breakpoint-2={[1,3]} breakpoint-3={[1,4]}>Column 1</PAX5.column>
+    <PAX5.column breakpoint-1={[1,2]} breakpoint-2={[1,3]} breakpoint-3={[1,4]}>Column 1</PAX5.column>
 </PAX5.row>
 ```
 
