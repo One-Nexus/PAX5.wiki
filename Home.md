@@ -71,7 +71,7 @@ export default App;
         <tr>
             <td><code><a href="#configuration">[config]</a></code></td>
             <td><code>Object</code></td>
-            <td><code>See <a href="#configuration">Config section</a></code></td>
+            <td><code><a href="#configuration">{...}</a></code></td>
             <td>Custom configuration to use when rendering the Row</td>
         </tr>
     </tbody>
@@ -122,7 +122,7 @@ export default App;
         <tr>
             <td><code><a href="#configuration">[config]</a></code></td>
             <td><code>Object</code></td>
-            <td><code>See <a href="#configuration">Config section</a></code></td>
+            <td><code><a href="#configuration">{...}</a></code></td>
             <td>Custom configuration to use when rendering the Row</td>
         </tr>
     </tbody>
